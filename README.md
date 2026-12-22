@@ -1,3 +1,9 @@
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Safeel%20A&fontSize=50&fontColor=C9B8FF&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%C2%B7%20AI%20Applications%20%C2%B7%20Kerala,%20India&descAlignY=58&descSize=16" width="100%" />
+
+</div>
+
 # Hi, I'm Safeel A
 
 I'm a final-year Computer Science student at MES College of Engineering, Kerala. I work on full-stack web applications and currently lead the technical teams at IEDC MESCE and µLearn MESCE.
